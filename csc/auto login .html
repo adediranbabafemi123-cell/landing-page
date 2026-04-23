@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Auto Login UI</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(to bottom, #1f2c3d, #4ca1af);
+        color: white;
+    }
+
+    .container {
+        text-align: center;
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    /* Avatar auto hover animation */
+    .avatar {
+        width: 120px;
+        height: 120px;
+        background: #e0e0e0;
+        border-radius: 50%;
+        margin: 0 auto 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: transform 0.3s ease;
+    }
+
+    .avatar:hover {
+        transform: scale(1.1);
+    }
+
+    .avatar img {
+        width: 60px;
+        opacity: 0.6;
+    }
+
+    .username {
+        font-size: 28px;
+        margin-bottom: 20px;
+        font-weight: 300;
+    }
+
+    .pin-box input {
+        width: 250px;
+        padding: 12px;
+        border: none;
+        outline: none;
+        font-size: 16px;
+        border-radius: 5px;
+        text-align: center;
+        transition: 0.3s;
+    }
+
+    /* Auto highlight on focus */
+    .pin-box input:focus {
+        box-shadow: 0 0 10px rgba(255,255,255,0.6);
+        transform: scale(1.05);
+    }
+
+    /* Forgot text animation */
+    .forgot {
+        margin-top: 10px;
+        font-size: 14px;
+        opacity: 0.8;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .forgot:hover {
+        opacity: 1;
+        text-decoration: underline;
+    }
+
+    /* Fade in animation */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Responsive automation */
+    @media (max-width: 500px) {
+        .pin-box input {
+            width: 200px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="avatar">
+        <img src="https://img.icons8.com/ios-filled/100/user.png">
+    </div>
+
+    <div class="username">Adediran Babafemi</div>
+
+    <div class="pin-box">
+        <input type="password" id="pin" placeholder="Enter PIN">
+    </div>
+
+    <div class="forgot">I forgot my PIN</div>
+
+</div>
+
+<script>
+    // Automation: auto-focus input when page loads
+    window.onload = () => {
+        document.getElementById("pin").focus();
+    };
+
+    // Automation: Enter key submits (demo)
+    document.getElementById("pin").addEventListener("keypress", function(e) {
+        if (e.key === "Enter") {
+            alert("Logging in...");
+        }
+    });
+</script>
+
+</body>
+</html>
+<!-- <style> 
+input[type=text] {
+  width: 130px;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  background-color: white;
+  background-image: url('searchicon.png');
+  background-position: 10px 10px; 
+  background-repeat: no-repeat;
+  padding: 12px 20px 12px 40px;
+  transition: width 0.1s ease-in-out;
+}
+
+input[type=text]:focus {
+  width: 300px;
+}
+</style>
+</head>
+<body>
+
+<h2>Animate width of search input</h2>
+
+<form>
+  <input type="text" name="search" placeholder="Search..">
+</form> -->

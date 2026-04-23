@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login Screen</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(to bottom, #2c3e50, #4ca1af), url(palm.jpg);
+        color: white;
+    }
+
+    .container {
+        text-align: center;
+    }
+
+    .avatar {
+        width: 120px;
+        height: 120px;
+        background: #e0e0e0;
+        border-radius: 50%;
+        margin: 0 auto 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .avatar img {
+        width: 60px;
+        opacity: 0.6;
+    }
+
+    .username {
+        font-size: 28px;
+        margin-bottom: 20px;
+        font-weight: 300;
+    }
+
+    .pin-box {
+        margin: 20px auto;
+    }
+
+    .pin-box input {
+        width: 250px;
+        padding: 10px;
+        border: none;
+        outline: none;
+        font-size: 16px;
+        border-radius: 2px;
+        text-align: center;
+    }
+
+    .forgot {
+        margin-top: 10px;
+        font-size: 14px;
+        opacity: 0.8;
+        cursor: pointer;
+    }
+
+    .forgot:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="avatar">
+        <!-- simple user icon -->
+        <img src="https://img.icons8.com/ios-filled/100/user.png" alt="user">
+    </div>
+
+    <div class="username">Adediran Babafemi</div>
+
+    <div class="pin-box">
+        <input type="password" placeholder="PIN">
+    </div>
+
+    <div class="forgot">I forgot my PIN</div>
+
+</div>
+
+</body>
+</html>
